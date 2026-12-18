@@ -12,6 +12,10 @@ Say one messy sentence and five fireflies split it up and carry each piece to th
 
 <a href="https://crepzieee.github.io/fireflies/"><img src="media/fireflies.png" width="640" alt="Fireflies pulling pieces out of a sentence and sorting them into jars"></a>
 
+### [The Paper Pit](https://github.com/crepzieee/paper-pit) · [play it](https://crepzieee.github.io/paper-pit/)
+
+A glowing 3D trading pit where five little bots each copy a famous trading blunder (the 2005 fat finger, Barings, tulip mania, the 2021 squeeze, Archegos) and their mistakes actually move the price. You trade $100k of paper money against them, and at the closing bell it replays your day and tags every losing trade with the mistake you made. Seeded days, so friends can play the same market.
+
 ### [Shoal](https://github.com/crepzieee/light-house) · [try it](https://crepzieee.github.io/light-house/)
 
 Paste a GitHub repo and get a grade for how well AI coding agents will work in it, the fixes in order of impact, and a ready-to-commit `AGENTS.md`. Runs entirely in the browser on the public GitHub API, with unit tests in CI.
