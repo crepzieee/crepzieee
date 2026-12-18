@@ -20,4 +20,4 @@ Paste a GitHub repo and get a grade for how well AI coding agents will work in i
 
 ---
 
-Going to nwHacks 2027 (hopefully). Usually working in JavaScript, Three.js, WebGL shaders, Web Audio and canvas.
+Mostly JavaScript: Three.js, WebGL shaders, Web Audio, canvas, and plain DOM with no framework when I can get away with it.
