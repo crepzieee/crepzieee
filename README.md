@@ -1,0 +1,23 @@
+I make things for the browser that you can play with: 3D scenes, small tools, odd little desks with creatures that do the work. Everything here runs from one page, with no account and no API key.
+
+### [Night Shift](https://github.com/crepzieee/night-shift) · [play it](https://crepzieee.github.io/night-shift/)
+
+A lighthouse at the edge of the internet. Scroll through a night sea into the keeper's room, where the telescope, radio, logbook, signal lamp and old computer all still work. Three.js, custom water shader, and no image, model or audio files: every texture and sound is generated in code.
+
+<a href="https://crepzieee.github.io/night-shift/"><img src="media/night-shift.png" width="640" alt="The keeper's watch room in Night Shift"></a>
+
+### [Fireflies](https://github.com/crepzieee/fireflies) · [try it](https://crepzieee.github.io/fireflies/)
+
+Say one messy sentence and five fireflies split it up and carry each piece to the right jar, with dates, countdowns and email drafts. A procedurally animated spider cleans up after them. One HTML file, Web Speech API, works offline.
+
+<a href="https://crepzieee.github.io/fireflies/"><img src="media/fireflies.png" width="640" alt="Fireflies pulling pieces out of a sentence and sorting them into jars"></a>
+
+### [Shoal](https://github.com/crepzieee/light-house) · [try it](https://crepzieee.github.io/light-house/)
+
+Paste a GitHub repo and get a grade for how well AI coding agents will work in it, the fixes in order of impact, and a ready-to-commit `AGENTS.md`. Runs entirely in the browser on the public GitHub API, with unit tests in CI.
+
+<a href="https://crepzieee.github.io/light-house/"><img src="media/shoal.png" width="640" alt="Shoal grading a repository"></a>
+
+---
+
+Going to nwHacks 2027 (hopefully). Usually working in JavaScript, Three.js, WebGL shaders, Web Audio and canvas.
