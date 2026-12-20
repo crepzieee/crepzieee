@@ -2,7 +2,7 @@ I make things for the browser that you can play with: 3D scenes, small tools, od
 
 ### [Tape](https://github.com/crepzieee/tape) · [try it](https://crepzieee.github.io/tape/)
 
-A day-trading research agent, named after reading the tape. It ranks the hottest coins and stocks by how tradeable they are right now and gives each one a plan: long, short or wait, with an entry zone, a stop, targets, a position sizer and a backtest of the same signal on the same chart. Nvidia, Apple, Microsoft and Google get a daily read with their candles and trend. Drop in any chart screenshot and Claude reads it; Ask Tape is an agent that pulls live setups and searches the news before it answers. Live Binance data, a GitHub Action for stock candles, and it never touches your money.
+A day-trading research agent, named after reading the tape. It ranks the hottest coins and stocks by how tradeable they are right now and gives each one a plan: long, short or wait, with an entry zone, a stop, targets and a backtest of the same signal on the same chart. Nvidia, Apple, Microsoft and Google get a daily read. The practice desk lets you paper trade on a live chart, or replay a past day at 15x with the future hidden, and it grades every trade on whether you followed the rules. Drop in any chart screenshot and Claude reads it; Ask Tape is an agent that pulls live setups and searches the news before it answers. It never touches your money.
 
 <a href="https://crepzieee.github.io/tape/"><img src="media/tape.png" width="640" alt="Tape's home screen with a live Bitcoin chart and the trade plan drawn on it"></a>
 
@@ -17,10 +17,6 @@ A lighthouse at the edge of the internet. Scroll through a night sea into the ke
 Say one messy sentence and five fireflies split it up and carry each piece to the right jar, with dates, countdowns and email drafts. A procedurally animated spider cleans up after them. One HTML file, Web Speech API, works offline.
 
 <a href="https://crepzieee.github.io/fireflies/"><img src="media/fireflies.png" width="640" alt="Fireflies pulling pieces out of a sentence and sorting them into jars"></a>
-
-### [The Paper Pit](https://github.com/crepzieee/paper-pit) · [play it](https://crepzieee.github.io/paper-pit/)
-
-A glowing 3D trading pit where five little bots each copy a famous trading blunder (the 2005 fat finger, Barings, tulip mania, the 2021 squeeze, Archegos) and their mistakes actually move the price. You trade $100k of paper money against them, and at the closing bell it replays your day and tags every losing trade with the mistake you made. Seeded days, so friends can play the same market.
 
 ---
 
