@@ -1,4 +1,10 @@
-I make things for the browser that you can play with: 3D scenes, small tools, odd little desks with creatures that do the work. Everything here runs from one page, with no account and no API key.
+I make things for the browser that you can play with: 3D scenes, small tools, odd little desks with creatures that do the work. Everything here runs from one page, with no account.
+
+### [Wick](https://github.com/crepzieee/wick) · [try it](https://crepzieee.github.io/wick/)
+
+A day-trading research agent. It ranks the hottest coins and stocks by how tradeable they are right now and gives each one a plan: long, short or wait, with an entry zone, a stop, targets, a position sizer and a backtest of the same signal on the same chart. Nvidia, Apple, Microsoft and Google float on the home screen with daily reads. Drop in any chart screenshot and Claude reads it; Ask Wick is an agent that pulls live setups and searches the news before it answers. Live Binance data, a GitHub Action for stock candles, and it never touches your money.
+
+<a href="https://crepzieee.github.io/wick/"><img src="media/wick.png" width="640" alt="Wick's home screen with Nvidia, Apple, Microsoft and Alphabet as glowing orbs"></a>
 
 ### [Night Shift](https://github.com/crepzieee/night-shift) · [play it](https://crepzieee.github.io/night-shift/)
 
