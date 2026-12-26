@@ -1,3 +1,11 @@
+## [See my portfolio → crepzieee.github.io](https://crepzieee.github.io/)
+
+<a href="https://crepzieee.github.io/"><img src="media/portfolio.jpg" width="820" alt="My portfolio: a sailing ship and a lighthouse on a sunset sea, with the name Armia in big letters"></a>
+
+Low Tide, Night Shift, Cyrus, Fireflies, Tape, Shoal and Paper Pit, all on one page.
+
+---
+
 I make things for the browser that you can play with: 3D scenes, small tools, odd little desks with creatures that do the work. Everything here runs from one page, with no account.
 
 ### [Tape](https://github.com/crepzieee/tape) · [try it](https://crepzieee.github.io/tape/)
